@@ -14,10 +14,11 @@ In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen 
         return new ResponseEntity<String>(heuteDatumString, eigeneResponseHeader, HttpStatus.ACCEPTED);
     }
         
+<br>
 
 Die HTTP-Response-Header kann man sich mit den Entwickler-Tools der gängigen Browser anschauen.
-Im Firefox-Browser erreicht man diese z.B. unter "Tools | Web Developer | Network".
-Nach öffnen der Tools ist die entsprechende URL zu laden, z.B. http://localhost:8080/rest1/datumUndZeitMitResponseEntity bei lokaler Ausführung der Spring-Boot-Applikation:
+Im Firefox-Browser erreicht man diese z.B. unter *"Tools | Web Developer | Network"*.
+Nach Öffnen der Tools ist die entsprechende URL zu laden, z.B. http://localhost:8080/rest1/datumUndZeitMitResponseEntity bei lokaler Ausführung der Spring-Boot-Applikation:
 
 ![Screenshot von Tab "Network" in den Web-Developer-Tools von Browser "Firefox"](screenshots/firefox_responseHeaders.png)
 
