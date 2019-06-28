@@ -32,5 +32,5 @@ Nach Öffnen des Tools ist die entsprechende URL zu laden, z.B. bei lokaler Ausf
 
 <br>    
 
-![Screenshot von Tab "Network" in den Web-Developer-Tools von Browser "Firefox"](screenshots/firefox_responseHeaders.png)
+![Screenshot von Tab "Network" in den Web-Developer-Tools von Browser "Firefox"](screenshots/Firefox_responseHeaders.png)
 
