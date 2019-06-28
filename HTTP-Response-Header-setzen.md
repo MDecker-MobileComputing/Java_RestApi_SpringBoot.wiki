@@ -1,6 +1,9 @@
-In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen von eigenen [HTTP-Response-Headern](https://developer.mozilla.org/en-US/docs/Glossary/Response_header) zeigt:
+In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen von eigenen 
+[HTTP-Response-Headern](https://developer.mozilla.org/en-US/docs/Glossary/Response_header) zeigt:
 
-    @RequestMapping(value = "/datumUndZeitMitResponseEntity", method = RequestMethod.GET, produces = MediaType.TEXT_PLAIN_VALUE)
+    @RequestMapping(value    = "/datumUndZeitMitResponseEntity", 
+                    method   = RequestMethod.GET, 
+                    produces = MediaType.TEXT_PLAIN_VALUE)
     public ResponseEntity<String> datumUndZeitMitResponseEntity() {
         
         Date heuteDate = new Date();
@@ -11,7 +14,10 @@ In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen 
         eigeneResponseHeader.set("Server"       , "Spring Boot RestController");
         eigeneResponseHeader.set("Cache-Control", "no-cache"                  );
                   
-        return new ResponseEntity<String>(heuteDatumString, eigeneResponseHeader, HttpStatus.ACCEPTED);
+        return new ResponseEntity<String>(heuteDatumString, 
+                                          eigeneResponseHeader, 
+                                          HttpStatus.ACCEPTED // 202
+                                         );
     }
 
 Auch der HTTP-Status-Code wird auf einen speziellen Wert gesetzt, nämlich [`ACCEPTED` (202)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/202).
