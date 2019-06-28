@@ -11,12 +11,12 @@ In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen 
         String heuteDatumString = heuteDate.toString();
         
         HttpHeaders eigeneResponseHeader = new HttpHeaders();
-        eigeneResponseHeader.set("Server"       , "Spring Boot RestController");
-        eigeneResponseHeader.set("Cache-Control", "no-cache"                  );
+        eigeneResponseHeader.set( "Server"       , "Spring Boot RestController" );
+        eigeneResponseHeader.set( "Cache-Control", "no-cache"                   );
                   
-        return new ResponseEntity<String>(heuteDatumString, 
-                                          eigeneResponseHeader, 
-                                          HttpStatus.ACCEPTED // 202
+        return new ResponseEntity<String>( heuteDatumString, 
+                                           eigeneResponseHeader, 
+                                           HttpStatus.ACCEPTED // 202
                                          );
     }
 
