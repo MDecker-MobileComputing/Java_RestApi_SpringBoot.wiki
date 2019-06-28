@@ -14,7 +14,7 @@ Seite einige Beispiele vorgestellt werden.
 <br>
 
 
-## Rest-Methoden für POST-Requests
+## Rest-Methode für POST-Requests in *Spring Boot*
 
 Damit eine Rest-Methode in einer mit *Spring Boot* erstellten Applikation einen POST-Request entgegennimmt muss
 in der entsprechenden Annotation `@RequestMapping` das Attribut `method = RequestMethod.POST` gesetzt sein.
