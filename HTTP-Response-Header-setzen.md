@@ -13,12 +13,18 @@ In der Klasse `DatumUndZeitRestController` gibt es eine Methode, die das Setzen 
                   
         return new ResponseEntity<String>(heuteDatumString, eigeneResponseHeader, HttpStatus.ACCEPTED);
     }
-        
+
+Auch der HTTP-Status-Code wird auf einen speziellen Wert gesetzt, nämlich [`ACCEPTED` (202)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/202).
+
 <br>
 
-Die HTTP-Response-Header kann man sich mit den Entwickler-Tools der gängigen Browser anschauen.
-Im Firefox-Browser erreicht man diese z.B. unter *"Tools | Web Developer | Network"*.
-Nach Öffnen der Tools ist die entsprechende URL zu laden, z.B. http://localhost:8080/rest1/datumUndZeitMitResponseEntity bei lokaler Ausführung der Spring-Boot-Applikation:
+Die HTTP-Status-Code und den HTTP-Response-Header kann man sich mit den Entwickler-Tools der gängigen Browser anschauen.
+Im Firefox-Browser erreicht man diese z.B. unter *"Tools | Web Developer | Network"* (siehe auch Screenshot unten).
+Nach Öffnen des Tools ist die entsprechende URL zu laden, z.B. bei lokaler Ausführung unter der folgenden URL: 
+
+    http://localhost:8080/rest1/datumUndZeitMitResponseEntity
+
+<br>    
 
 ![Screenshot von Tab "Network" in den Web-Developer-Tools von Browser "Firefox"](screenshots/firefox_responseHeaders.png)
 
