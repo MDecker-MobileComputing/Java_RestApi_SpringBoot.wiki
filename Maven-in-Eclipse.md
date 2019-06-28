@@ -32,4 +32,4 @@ Nach dem Start dieser *Run Configuration* sollte im View "Console" von Eclipse s
 
 <br>
 
-Durch Klick auf den roten Button ("Terminate") wird die Applikation beendet.
+Durch Klick auf den roten Button ("Terminate") in der Toolbar dieses Views wird die Applikation beendet.
