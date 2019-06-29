@@ -45,6 +45,6 @@ Diese Erweiterung kann im *Chrome Web Store* unter
 [dieser URL](https://chrome.google.com/webstore/detail/restlet-client-rest-api-t/aejoelaoggembcahagimdiliamlcdmfm)
 installiert werden.
 
-![Screenshot von "Restlet Client" in Chrome-Browser](Chrome_RestletClient_PostRequest.png)
+![Screenshot von "Restlet Client" in Chrome-Browser](screenshots/chrome_RestletClient_PostRequest.png)
 
 <br>
