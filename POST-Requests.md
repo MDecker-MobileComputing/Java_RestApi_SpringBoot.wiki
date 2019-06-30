@@ -51,6 +51,6 @@ installiert werden.
 
 ## POST-Request in Firefox-Browser mit "RESTClient"
 
-Im Browser *Mozilla Firefox* kann z.B. mit dem Add-on [""](https://addons.mozilla.org/fr/firefox/addon/restclient/) ein POST-Request abgesetzt werden, was der folgende Screenshot zeigt:
+Im Browser *Mozilla Firefox* kann z.B. mit dem Add-on [RESTClient von Chao ZHOU](https://addons.mozilla.org/fr/firefox/addon/restclient/) ein POST-Request abgesetzt werden, was der folgende Screenshot zeigt:
 
 ![Screenshot von "RESTClient" in Firefox-Browser](screenshots/Firefox_RestClient_PostRequest.png)
