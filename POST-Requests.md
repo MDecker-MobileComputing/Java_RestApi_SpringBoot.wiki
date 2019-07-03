@@ -11,6 +11,8 @@ Im Gegensatz zu einem GET-Request kann ein POST-Request nicht einfach durch Lade
 erzeugt werden; es werden spezielle Programme oder Browser-Erweiterungen benötigt, von denen auf dieser
 Seite einige Beispiele vorgestellt werden.
 
+`GET` und `POST` sind übrigens sog. HTTP-Verben, es gibt aber noch weitere, siehe z.B. [hier](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods).
+
 <br>
 
 
